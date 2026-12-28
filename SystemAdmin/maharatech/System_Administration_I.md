@@ -1720,7 +1720,7 @@ By mastering advanced process and job control, you enhance your ability to multi
 These techniques empower you to manage and schedule processes effectively, ensuring that your Linux system remains secure, responsive, and efficient.
 
 
---# **Controlling Services and Daemons in Linux**
+# **Controlling Services and Daemons in Linux**
 
 In Red Hat Enterprise Linux, **systemd** is the first process that starts (PID 1), managing all other system services and processes.
 
